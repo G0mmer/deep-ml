@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**1** solved · 1 problems · 0 labs · 0 math · 0 intuition
+**2** solved · 1 problems · 0 labs · 1 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -13,6 +13,12 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Tensor Puzzle: Extract the Diagonal](https://www.deep-ml.com/problems/1271) | easy | 2026-12-27 | [solution](problems/1271-tensor-puzzle-extract-the-diagonal) |
+
+## Math
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [Regularization and Generalization](https://www.deep-ml.com/math-problems/31) | medium | 2026-12-27 | [solution](math/0031-regularization-and-generalization) |
 
 ---
 
